@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    scroll-padding: 0;
+}
+body{
+    margin: 10%;
+    background-color: rgb(141, 177, 198);
+}
+.contenedor{
+    display: grid;
+    gap: 90px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+.fotos{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    width: 320px;
+    height: 320px;
+    margin: 12px;
+    background-color: whitesmoke;
+    transition: transform 1s ease;
+}
+img{
+    width: 270px;
+    height: 270px;
+}
+
+@media(min-width:768px){
+    .contenedor{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .contenedor{
+    display: grid;
+    gap: 90px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+.fotos{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    width: 295px;
+    height: 295px;
+    margin: 9px;
+    background-color: whitesmoke;
+    transition: transform 1s ease;
+}
+img{
+    width: 245px;
+    height: 245px;
+}
+    
+    
+}
+@media(min-width:1024px){
+    .contenedor{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* imagen rotada */
+/* 1 */
+.fotos:nth-child(1){
+    transform: rotate(15deg);
+}
+/* 2 */
+.fotos:nth-child(2){
+    transform: rotate(-15deg);
+}
+/* 3 */
+.fotos:nth-child(3){
+    transform: rotate(15deg);
+}
+/* 4 */
+.fotos:nth-child(4){
+    transform: rotate(-15deg);
+}
+/* 5 */
+.fotos:nth-child(5){
+    transform: rotate(15deg);
+}
+/* 6 */
+.fotos:nth-child(6){
+    transform: rotate(-15deg);
+}
+/* 7 */
+.fotos:nth-child(7){
+    transform: rotate(15deg);
+}
+/* 8 */
+.fotos:nth-child(8){
+    transform: rotate(-15deg);
+}
+/* 9 */
+.fotos:nth-child(9){
+    transform: rotate(15deg);
+}
+/* 10 */
+.fotos:nth-child(10){
+    transform: rotate(-15deg);
+}
+/* 11 */
+.fotos:nth-child(11){
+    transform: rotate(15deg);
+}
+/* 12 */
+.fotos:nth-child(12){
+    transform: rotate(-15deg);
+}
+/* 13 */
+.fotos:nth-child(13){
+    transform: rotate(15deg);
+}
+/* 14 */
+.fotos:nth-child(14){
+    transform: rotate(-15deg);
+}
+/* 15 */
+.fotos:nth-child(15){
+    transform: rotate(15deg);
+}
+.fotos:hover{
+  transform: scale(1.1);
+  transition: transform 1s ease;
+}
